@@ -364,11 +364,11 @@ const PaymentSummary = ({ data, setData, errors, isProcessing, onSubmit, onBack,
                             <div className="ml-3 text-sm">
                                 <label className="text-gray-700">
                                     {t.agreeToTerms}
-                                    <a href={route('terms')} className="text-green-500 hover:underline ml-1">
+                                    <a href="#" className="text-green-500 hover:underline ml-1">
                                         {t.terms}
                                     </a>
                                     {t.and}
-                                    <a href={route('privacy')} className="text-green-500 hover:underline ml-1">
+                                    <a href="#" className="text-green-500 hover:underline ml-1">
                                         {t.privacy}
                                     </a>
                                 </label>
